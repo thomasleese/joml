@@ -1,12 +1,12 @@
 [project]
 name = "joml"
-version = "0.2.0"
+version = "0.2.1"
 description = "A markup language for describing journeys"
 readme = "README.md"
 authors = [
     { name = "Thomas Leese", email = "thomas@leese.io" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = []
 
 [build-system]
